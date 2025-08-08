@@ -1,0 +1,11 @@
+<html>
+    <body>
+        <form method="post" action="/update/<%=mydata._id%>">
+            Name:- <input type="text" name="txt1" value="<%= mydata.uname %>" required/><br>
+            Mobile:- <input type="text" name="txt2" value="<%= mydata.umobile %>" required /><br>
+            Email:- <input type="email" name="txt3" value="<%= mydata.uemail %>" required /><br>
+            Password:- <input type="password" name="txt4" value="<%= mydata.upassword %>" required /><br>
+            <input type="submit" />
+        </form>
+    </body>
+</html>
